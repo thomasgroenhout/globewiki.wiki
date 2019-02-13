@@ -46,7 +46,7 @@
 </tr>
 <tr>
 <td>12-17 May</td>
-<td>Study Trip to Singapore</td>
+<td>Study trip to Singapore</td>
 </tr>
 </table>
 
@@ -84,7 +84,10 @@
 </tr>
 </table>
 
-topics to add still
+Even though this is really only 3 classes, it fulfills UNC's 12-credit requirement for study-abroad students.
+
+
+## topics to add still
 * classes
 * cell service
 * money/banking
