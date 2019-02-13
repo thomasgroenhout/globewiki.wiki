@@ -132,11 +132,21 @@ For each semester abroad, each GLOBE student must complete 2 of the following it
 ## Living Arrangements
 
 ### I-House
-Historically, CBS + UNC GLOBE cohorts have lived in this dorm during the semester at CUHK.
+Historically, CBS and UNC GLOBE cohorts have lived in this dorm during the semester at CUHK.  This is a nice bonding experience, and they remodeled before the 2018-2019 academic year.  The beds are pretty hard, but you'll get used to it.  The Spring 2019 fee is 6,315HKD (800USD, yes, for the whole semester) for a double rooms in I-House.  This is payable in cash at the bank on campus (you DO NOT need to open an HK bank account).
+
+### Private Apartment / AirBnb
+While this is technically an option, it's probably not the most cost-effective choice.  You will be hard-pressed to find accommodation on HK Island for less than 2,000USD/month.  The main part of Hong Kong (Central) is about 40 minutes away by MTR.  The trip costs ~20HKD (~10 with student Octopus), so you'd have to make this trip about 3,680 times to break even dollar-wise.  That said, time is money, and CUHK is kind of far away from everything.
+
+## Hong Kong Student Visa
+
+### Process
+You will get an email from Joseph in November asking you to fill out some Visa forms and pay the application fees.  CUHK will be sponsoring you for a student visa, so they will manage the process once you submit the forms to Joseph.  They will express mail you the sticker to put in your passport in December.  If you'll be traveling in December, you can also ask them to pick it up in person once you get to Hong Kong.  You'll just have to leave (go to Macau/Shenzhen) and re-enter as a student.
+
+### Arrival at HK Airport
+* You can go through immigration as a Hong Kong Resident (the green writing, not the red one)
+* You do not need to fill out the immigration form they give on the airplane
 
 ## topics to add still
-* dorms/how to pay for that
-* hk visa
 * packing list
 * entertainment/shopping
 * food
