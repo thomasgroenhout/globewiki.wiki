@@ -49,6 +49,7 @@
 <td>Study trip to Singapore</td>
 </tr>
 </table>
+
 ## Classes
 <table>
 <tr>
@@ -83,11 +84,14 @@
 </tr>
 </table>
 Even though this is really only 3 classes, it fulfills UNC's 12-credit requirement for study-abroad students.
+
 ## Cell Service
+
 ### T-Mobile
 * Easiest option
 * Service is slightly better than unusable 
 * Easy number transfer process
+
 ### Local SIM Cards + Transfer number to Google Voice
 * Slightly more complicated
 * Great service
