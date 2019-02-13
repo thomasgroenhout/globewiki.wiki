@@ -59,22 +59,22 @@
 <th>Description</th>
 </tr>
 <tr>
-<td>MGNT4510</td>
+<td>MGNT 4510</td>
 <td>China Business</td>
 <td>3.0</td>
-<td>GLOBE elective about...Chinese business</td>
+<td>GLOBE elective</td>
 </tr>
 <tr>
-<td>MKTG4070</td>
+<td>MKTG 4070</td>
 <td>Marketing in China</td>
 <td>3.0</td>
-<td>2nd-level marketing course focused on Chinese practices</td>
+<td>GLOBE elective</td>
 </tr>
 <tr>
-<td>DSME2030</td>
+<td>DSME 2030</td>
 <td>Operations</td>
 <td>3.0</td>
-<td></td>
+<td>BUSI 403</td>
 </tr>
 <tr>
 <td>IBBA4010</td>
