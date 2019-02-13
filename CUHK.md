@@ -114,10 +114,21 @@ Many shops in HK only take cash and octopus card (a debit card loaded with cash)
 ### Credit Cards
 For AirBnbs and airfare, you should definitely get a credit card before coming here.  Most places in HK don't take Discover, so try to get some type of Visa or MasterCard.  This will help you build your credit and earn some cash back or travel rewards.
 
+## Scholarship
+
+### Application to Student Account
+Your $2,500 scholarship for the CUHK semester will post in early January (this year, 17 January).  You can probably get away with just paying the balance on your account less $2,500, and it will clear out when the scholarship posts.
+
+### Thank You Letter & Résumé
+Someone from the UBP office (maybe Jackie Fritsch) will also email you in January notifying you that you need to submit your updated resume (including the reception of the GLOBE scholarship) and a thank-you letter to the donor. You will submit these via a form linked in the email, and it will be through the same portal where you applied to business school.
+
+### Scholarship Giveback Requirement
+For each semester abroad (and receiving a scholarship), each student must 
+
 ## topics to add still
-* money/banking
 * scholarship info
 * dorms/how to pay for that
 * hk visa
 * packing list
 * entertainment/shopping
+* food
