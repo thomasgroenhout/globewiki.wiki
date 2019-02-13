@@ -1,6 +1,6 @@
 ## Flights
-[SkyScanner](https://www.skyscanner.com)
+* [SkyScanner](https://www.skyscanner.com)
 
 ## CUHK
-Blackboard
-CUSIS
+* [Blackboard](https://blackboard.cuhk.edu.hk)
+* CUSIS
