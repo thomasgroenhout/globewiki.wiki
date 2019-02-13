@@ -88,20 +88,28 @@ Even though this is really only 3 classes, it fulfills UNC's 12-credit requireme
 ## Cell Service
 
 ### T-Mobile
-* Easiest option
+* Easy option
 * Service is slightly better than unusable 
 * Easy number transfer process
 
 ### Local SIM Cards + Transfer number to Google Voice
 * Slightly more complicated
 * Great service
+* Less expensive (can probably spend less than $50 for the semester if you don't buy an airport SIM card)
 * Must actually own your phone and get it unlocked by US carrier
 * May not work with non-GSM American phones (i.e. Verizon, Sprint)
 * Find tutorial <a href="http://www.holovaty.com/writing/how-to-use-us-phone-internationally/">here</a>
 
+### Keep US Cell Provider
+* Easiest option
+* Good service
+* No number transfer process
+* Expensive ($10/day + your usual monthly fee)
+
+## Finance
+Many shops in HK only take cash and octopus card (a debit card loaded with cash).  For this reason, you need to have access to a bank account with low (or 0) ATM fees.  Capital One Checking accounts for North Carolina residents have no ATM fees (and they convert HKD at spot) since Capital One doesn't have any locations there.  If you live out of state, you may need to explore other options to pay the lowest fees.
+
 ## topics to add still
-* classes
-* cell service
 * money/banking
 * scholarship info
 * dorms/how to pay for that
