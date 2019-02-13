@@ -37,6 +37,10 @@
 <td>LDOC</td>
 </tr>
 <tr>
+<td>25 April - 11 May</td>
+<td>Exam Period</td>
+</tr>
+<tr>
 <td>12-17 May</td>
 <td>Study Trip to Singapore</td>
 </tr>
