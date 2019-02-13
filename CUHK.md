@@ -46,6 +46,19 @@
 </tr>
 </table>
 
+## Classes
+<table>
+<tr>
+<th>ID</th>
+<th>Class</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>ID</td>
+<td>Class</td>
+<td>Description</td>
+</tr>
+</table>
 
 topics to add still
 * classes
