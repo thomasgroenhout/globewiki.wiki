@@ -49,7 +49,6 @@
 <td>Study trip to Singapore</td>
 </tr>
 </table>
-
 ## Classes
 <table>
 <tr>
@@ -83,9 +82,18 @@
 <td>Study Trip to Singapore</td>
 </tr>
 </table>
-
 Even though this is really only 3 classes, it fulfills UNC's 12-credit requirement for study-abroad students.
-
+## Cell Service
+### T-Mobile
+* Easiest option
+* Service is slightly better than unusable 
+* Easy number transfer process
+### Local SIM Cards + Transfer number to Google Voice
+* Slightly more complicated
+* Great service
+* Must actually own your phone and get it unlocked by US carrier
+* May not work with non-GSM American phones (i.e. Verizon, Sprint)
+* Find tutorial <a href="http://www.holovaty.com/writing/how-to-use-us-phone-internationally/">here</a>
 
 ## topics to add still
 * classes
