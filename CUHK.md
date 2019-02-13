@@ -18,7 +18,7 @@
 </tr>
 <tr>
 <td>4-8 February</td>
-<td>Chinese New Year (no school)</td>
+<td>Chinese New Year (no class)</td>
 </tr>
 <tr>
 <td>2 March</td>
@@ -27,6 +27,10 @@
 <tr>
 <td>8 March</td>
 <td>Field Trip to Shenzhen</td>
+</tr>
+<tr>
+<td>1-6 April</td>
+<td>Reading Week (no class)</td>
 </tr>
 <tr>
 <td>18 April</td>
