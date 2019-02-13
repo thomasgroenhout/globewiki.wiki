@@ -123,10 +123,18 @@ Your $2,500 scholarship for the CUHK semester will post in early January (this y
 Someone from the UBP office (maybe Jackie Fritsch) will also email you in January notifying you that you need to submit your updated resume (including the reception of the GLOBE scholarship) and a thank-you letter to the donor. You will submit these via a form linked in the email, and it will be through the same portal where you applied to business school.
 
 ### Scholarship Giveback Requirement
-For each semester abroad (and receiving a scholarship), each student must 
+For each semester abroad, each GLOBE student must complete 2 of the following items in order to perpetuate the program.
+1. Submit 5 photos (preferably including you)
+2. Submit a blog post
+3. Volunteer at a UBGP event
+4. Meet with prospective students to share experiences
+
+## Living Arrangements
+
+### I-House
+Historically, CBS + UNC GLOBE cohorts have lived in this dorm during the semester at CUHK.
 
 ## topics to add still
-* scholarship info
 * dorms/how to pay for that
 * hk visa
 * packing list
