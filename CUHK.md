@@ -1,5 +1,9 @@
-### Spring 2019 Semester Calendar (GLOBE 13)
+## Spring 2019 Semester Calendar (GLOBE 13)
 <table>
+<tr>
+<th>Date</th>
+<th>Event</th>
+</tr>
 <tr>
 <td>2-3 January</td>
 <td>Arrive in Hong Kong</td>
@@ -51,12 +55,32 @@
 <tr>
 <th>ID</th>
 <th>Class</th>
+<th>Credits</th>
 <th>Description</th>
 </tr>
 <tr>
-<td>ID</td>
-<td>Class</td>
-<td>Description</td>
+<td>MGNT4510</td>
+<td>China Business</td>
+<td>3.0</td>
+<td>GLOBE elective about...Chinese business</td>
+</tr>
+<tr>
+<td>MKTG4070</td>
+<td>Marketing in China</td>
+<td>3.0</td>
+<td>2nd-level marketing course focused on Chinese practices</td>
+</tr>
+<tr>
+<td>DSME2030</td>
+<td>Operations</td>
+<td>3.0</td>
+<td></td>
+</tr>
+<tr>
+<td>IBBA4010</td>
+<td>Issues in Asian Business</td>
+<td>3.0</td>
+<td>Study Trip to Singapore</td>
 </tr>
 </table>
 
