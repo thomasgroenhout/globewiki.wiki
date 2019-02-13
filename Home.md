@@ -1,2 +1,2 @@
-<img src="https://drive.google.com/file/d/16DE78QxncC6fEVJB0zVYgg79O7jx774W/preview" width="640" height="480" />
+![Hong Kong](https://doc-0k-08-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/uuggh0l2jnh2cjh7ubfmfgahf9t3ej7k/1550037600000/17858722246893324018/*/16DE78QxncC6fEVJB0zVYgg79O7jx774W?e=view)
 Hello, and welcome to the unofficial GLOBE wiki.  This wiki serves to aggregate acquired knowledge of previous UNC GLOBErs into one centralized spot.  Please note that the content of this wiki is in no way endorsed, written, or published by UNC, Kenan-Flagler, or any of its employees.
