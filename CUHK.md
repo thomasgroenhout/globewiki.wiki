@@ -45,3 +45,14 @@
 <td>Study Trip to Singapore</td>
 </tr>
 </table>
+
+
+topics to add still
+* classes
+* cell service
+* money/banking
+* scholarship info
+* dorms/how to pay for that
+* hk visa
+* packing list
+* entertainment/shopping
