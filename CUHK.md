@@ -107,7 +107,12 @@ Even though this is really only 3 classes, it fulfills UNC's 12-credit requireme
 * Expensive ($10/day + your usual monthly fee)
 
 ## Finance
+
+### Paying in HK
 Many shops in HK only take cash and octopus card (a debit card loaded with cash).  For this reason, you need to have access to a bank account with low (or 0) ATM fees.  Capital One Checking accounts for North Carolina residents have no ATM fees (and they convert HKD at spot) since Capital One doesn't have any locations there.  If you live out of state, you may need to explore other options to pay the lowest fees.
+
+### Credit Cards
+For AirBnbs and airfare, you should definitely get a credit card before coming here.  Most places in HK don't take Discover, so try to get some type of Visa or MasterCard.  This will help you build your credit and earn some cash back or travel rewards.
 
 ## topics to add still
 * money/banking
