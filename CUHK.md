@@ -1,8 +1,24 @@
 ### Spring 2019 Semester Calendar (GLOBE 13)
 <table>
 <tr>
-<td>1-3 January</td>
+<td>2-3 January</td>
 <td>Arrive in Hong Kong</td>
+</tr>
+<tr>
+<td>4-6 January</td>
+<td>Orientation</td>
+</tr>
+<tr>
+<td>7 January</td>
+<td>FDOC</td>
+</tr>
+<tr>
+<td>24 January</td>
+<td>Welcome Lunch</td>
+</tr>
+<tr>
+<td>4-8 February</td>
+<td>Chinese New Year (no school)</td>
 </tr>
 <tr>
 <td>2 March</td>
@@ -11,6 +27,10 @@
 <tr>
 <td>8 March</td>
 <td>Field Trip to Shenzhen</td>
+</tr>
+<tr>
+<td>18 April</td>
+<td>LDOC</td>
 </tr>
 <tr>
 <td>12-17 May</td>
