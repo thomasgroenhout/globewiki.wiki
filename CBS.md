@@ -1,4 +1,4 @@
-##Fall 2019 Semester Calendar (GLOBE 13)
+## Fall 2019 Semester Calendar (GLOBE 13)
 <table>
 <tr>
 <td>15 August</td>
